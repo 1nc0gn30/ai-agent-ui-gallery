@@ -1,3 +1,58 @@
+# ai-agent-ui-gallery
+
+A collection of 50+ plug-and-play AI chatbot UI components. Built by Tech Pro. Copy-paste React/HTML snippets for your next AI project.
+
+## Overview
+A collection of 50+ plug-and-play AI chatbot UI components. Built by Tech Pro. Copy-paste React/HTML snippets for your next AI project.
+
+## Tech Stack
+- React
+- Vite
+- Express
+- Netlify (deployed)
+
+## Project Structure
+```
+ai-agent-ui-gallery/
+  - public
+  - src
+  (36 files total)
+```
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- npm or yarn
+
+### Installation
+```bash
+git clone https://github.com/1nc0gn30/ai-agent-ui-gallery.git
+cd ai-agent-ui-gallery
+npm install
+```
+
+### Development
+```bash
+npm run dev
+```
+
+### Build
+```bash
+npm run build
+```
+
+### Available Scripts
+  npm run dev - vite --port=3000 --host=0.0.0.0
+  npm run build - vite build
+  npm run preview - vite preview
+  npm run clean - rm -rf dist
+  npm run lint - tsc --noEmit
+
+## Original README
+<details>
+<summary>Click to expand original README</summary>
+
 # AI Agent UI Gallery
 
 Production-ready gallery of chatbot UI patterns and interaction variants for React apps.
@@ -31,3 +86,29 @@ Copy `.env.example` to `.env.local` and set:
 
 ## Deployment
 Deploy the built `dist/` output to your static hosting provider (Netlify, Vercel, Cloudflare Pages, etc.).
+
+</details>
+
+## TODO / Roadmap
+- [ ] Add unit tests
+- [ ] Add LICENSE file
+- [ ] Add Dockerfile for containerized deployment
+- [ ] Consider adding Tailwind CSS
+- [ ] Add CI/CD pipeline
+- [ ] Add contribution guidelines (CONTRIBUTING.md)
+- [ ] Improve error handling and edge cases
+- [ ] Add environment variable documentation
+- [ ] Update dependencies to latest versions
+- [ ] Add code comments and inline documentation
+
+## Deployment
+This project is deployed on Netlify. See netlify.toml for configuration.
+
+## Author
+**Neal Frazier** - [@AshAmplifies](https://github.com/1nc0gn30)
+
+## Links
+- GitHub: https://github.com/1nc0gn30/ai-agent-ui-gallery
+
+---
+*This README was enhanced as part of the neals-projects-2026 batch update.*
